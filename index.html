@@ -39,6 +39,33 @@
             color: #38bdf8;
         }
 
+        .pantalla {
+            min-height: 100vh;
+        }
+
+        .portada {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+            text-align: center;
+            background: #0f172a;
+        }
+
+        .portada h1 {
+            font-size: 50px;
+            color: #38bdf8;
+        }
+
+        .portada p {
+            font-size: 20px;
+            color: #cbd5e1;
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
         .trabajos {
             display: flex;
             justify-content: center;
@@ -72,15 +99,24 @@
             display: inline-block;
             background: #38bdf8;
             color: #0f172a;
-            padding: 12px 20px;
+            padding: 12px 25px;
             border-radius: 10px;
             font-weight: bold;
-            margin-top: 10px;
+            margin-top: 15px;
+            cursor: pointer;
+            border: none;
+            font-size: 16px;
+        }
+
+        .boton:hover {
+            background: #7dd3fc;
         }
 
         .detalle-trabajo {
             background: #111c33;
             padding: 50px 20px;
+            min-height: 100vh;
+            text-align: center;
         }
 
         .detalle-trabajo h1 {
@@ -119,40 +155,47 @@
             text-align: center;
             color: #94a3b8;
         }
+
     </style>
 </head>
 
 <body>
 
-    <!-- PORTADA -->
-    <header id="inicio">
+    <!-- PANTALLA PRINCIPAL -->
+    <div id="inicio" class="pantalla portada">
+
         <h1>¡Hola, soy Álvaro!</h1>
-    </header>
 
-    <!-- SOBRE MÍ -->
-    <section>
         <h2>Sobre mí</h2>
-        <p>
-            Bienvenido a mi página web. Aquí publicaré los proyectos,
-            trabajos y actividades que realice con Arduino durante
-            1.º de Bachillerato en las asignaturas de TIG y TIC.
-        </p>
-    </section>
 
-    <!-- TRABAJOS -->
-    <section id="trabajos">
-        <h2>Mis trabajos de TIG y TIC en 1.º BCT</h2>
+        <p>
+            Soy un alumno de 1.º BCT Tecnológico y voy a publicar aquí
+            mis trabajos o proyectos.
+        </p>
+
+        <a class="boton" href="#menu">TRABAJOS</a>
+
+    </div>
+
+
+    <!-- PANTALLA DE TRABAJOS -->
+    <section id="menu" class="pantalla">
+
+        <h1>Trabajos de TIG y TIC con Arduino en 1.º BCT</h1>
+
+        <p>
+            En esta página encontrarás mis proyectos y actividades
+            realizados con Arduino.
+        </p>
 
         <div class="trabajos">
 
-            <!-- TRABAJO 1 -->
             <div class="card">
                 <h2>Trabajo 1</h2>
                 <p>Programación de un LED con Arduino.</p>
                 <a class="boton" href="#trabajo1">Ver trabajo</a>
             </div>
 
-            <!-- TRABAJO 2 -->
             <div class="card">
                 <h2>Trabajo 2</h2>
                 <p>Programación del coche fantástico con luces LED.</p>
@@ -160,7 +203,11 @@
             </div>
 
         </div>
+
+        <a class="boton" href="#inicio">Volver al inicio</a>
+
     </section>
+
 
     <!-- TRABAJO 1 -->
     <section id="trabajo1" class="detalle-trabajo">
@@ -175,16 +222,19 @@
         </p>
 
         <h2>Programación por bloques</h2>
+
         <img src="Captura de pantalla 2.jpg.png"
              alt="Programación por bloques de Arduino">
 
         <h2>Código Arduino</h2>
+
         <img src="captura del trabajo 1.1.jpg.png"
              alt="Código Arduino para encender y apagar un LED">
 
-        <a class="boton" href="#inicio">Volver al inicio</a>
+        <a class="boton" href="#menu">Volver a los trabajos</a>
 
     </section>
+
 
     <!-- TRABAJO 2 -->
     <section id="trabajo2" class="detalle-trabajo">
@@ -198,6 +248,7 @@
         </p>
 
         <h2>Código Arduino</h2>
+
         <img src="codigo coche fantastico.jpg.png"
              alt="Código Arduino del coche fantástico">
 
@@ -208,9 +259,10 @@
             Tu navegador no puede reproducir este vídeo.
         </video>
 
-        <a class="boton" href="#trabajos">Volver a los trabajos</a>
+        <a class="boton" href="#menu">Volver a los trabajos</a>
 
     </section>
+
 
     <!-- PIE DE PÁGINA -->
     <footer>
@@ -220,8 +272,5 @@
 </body>
 </html>
 ```
-
-
-         
 
 
